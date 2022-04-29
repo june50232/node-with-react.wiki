@@ -34,3 +34,13 @@ await collection.insertOne({
         }
     })
 ```
+
+if update the same code again:
+
+```
+    console.log("符合篩選條件的資料數量：", result.matchedCount);
+    console.log("實際完成更新的資料數量：", result.modifiedCount);
+
+// 符合篩選條件的資料數量： 1
+// 實際完成更新的資料數量： 0
+```
