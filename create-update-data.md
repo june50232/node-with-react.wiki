@@ -44,3 +44,18 @@ if update the same code again:
 // 符合篩選條件的資料數量： 1
 // 實際完成更新的資料數量： 0
 ```
+
+remove the update role:
+
+```
+    let result3 = await collection.updateOne({
+        level: 1,    
+    }, {
+        $unset: {
+            role: "reader"
+        }
+    })
+
+    console.log("符合篩選條件的資料數量3：", result3.matchedCount);
+    console.log("實際完成更新的資料數量3：", result3.modifiedCount);
+```
