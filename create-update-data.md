@@ -1,4 +1,10 @@
 
+### terminal
+
+```
+$ node file.js
+```
+
 ### create data
 
 ```
